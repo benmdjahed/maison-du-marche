@@ -1,0 +1,20 @@
+{
+  "name": "Maison de Marché — Admin",
+  "short_name": "M de Marché",
+  "description": "لوحة إدارة مالك منصة Maison de Marché",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#155eef",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

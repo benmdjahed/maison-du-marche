@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#155eef">
+  <meta name="description" content="لوحة إدارة Maison de Marché">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>Maison de Marché — Admin</title>
+  <style>
+    :root{--blue:#155eef;--blue2:#eaf1ff;--ink:#172033;--muted:#667085;--line:#e7ebf2;--bg:#f7f9fc;--white:#fff}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+    button{font:inherit;cursor:pointer}.shell{display:flex;min-height:100vh}.side{width:250px;background:#fff;border-left:1px solid var(--line);padding:24px 16px;display:flex;flex-direction:column;gap:22px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:800;color:var(--blue);font-size:17px}.logo{width:38px;height:38px;border-radius:12px;background:var(--blue);color:white;display:grid;place-items:center;font-weight:900}
+    .owner{background:var(--blue2);padding:12px;border-radius:14px;font-size:13px}.owner b{display:block;margin-bottom:4px}.nav{display:grid;gap:6px}.nav button{border:0;background:transparent;text-align:right;padding:12px;border-radius:11px;color:#475467}.nav button.active,.nav button:hover{background:var(--blue2);color:var(--blue);font-weight:700}
+    .side-note{margin-top:auto;color:var(--muted);font-size:11px;line-height:1.7}.main{flex:1;min-width:0;padding:26px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:24px}.top h1{font-size:24px;margin:0}.sub{color:var(--muted);font-size:13px;margin-top:6px}.pill{background:#eef4ff;color:var(--blue);padding:8px 12px;border-radius:999px;font-size:12px;font-weight:700}
+    .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 2px 8px #10182808}.metric-label{font-size:13px;color:var(--muted)}.metric{font-size:25px;font-weight:800;margin:9px 0 3px}.metric-foot{font-size:11px;color:#98a2b3}.section{margin-top:20px;display:grid;grid-template-columns:1.4fr 1fr;gap:14px}.section h2{font-size:16px;margin:0 0 16px}.rowline{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:13px;gap:12px}.status{color:#067647;background:#ecfdf3;border-radius:20px;padding:4px 9px;font-size:11px}.bluebtn{background:var(--blue);border:0;color:white;padding:10px 14px;border-radius:11px;font-weight:700}.outline{border:1px solid var(--line);background:white;color:var(--ink);padding:9px 12px;border-radius:11px}.notice{margin-top:18px;padding:13px 15px;border-radius:13px;background:#fff8e7;border:1px solid #f5dfaa;color:#805b12;font-size:12px;line-height:1.7}.mobile-menu{display:none}
+    @media(max-width:900px){.side{width:210px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section{grid-template-columns:1fr}}
+    @media(max-width:640px){.shell{display:block}.side{width:auto;border-left:0;border-bottom:1px solid var(--line);padding:13px 15px}.brand{font-size:15px}.owner,.side-note{display:none}.nav{display:flex;overflow:auto;gap:5px}.nav button{white-space:nowrap;padding:9px 11px;font-size:12px}.main{padding:18px 14px}.top h1{font-size:20px}.top{align-items:flex-start}.grid{gap:9px}.card{padding:13px}.metric{font-size:21px}.pill{font-size:10px;padding:7px 9px}}
+  </style>
+</head>
+<body>
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><div class="logo">M</div><span>Maison de Marché<br><small style="font-weight:500;color:#667085">لوحة المالك</small></span></div>
+    <div class="owner"><b>حساب المالك الرئيسي</b>صلاحيات الإدارة الكاملة ستكون لك بعد ربط النظام الآمن.</div>
+    <nav class="nav" aria-label="القائمة الرئيسية">
+      <button class="active" data-page="overview">نظرة عامة</button>
+      <button data-page="merchants">التجار</button>
+      <button data-page="orders">الطلبات</button>
+      <button data-page="listings">الإعلانات والعقارات</button>
+      <button data-page="commissions">العمولات والاشتراكات</button>
+      <button data-page="settings">الإعدادات</button>
+    </nav>
+    <div class="side-note">Maison de Marché Internationale<br>واجهة أولية قابلة للتطوير</div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <div><h1 id="pageTitle">نظرة عامة</h1><div class="sub">مرحباً بك في مركز التحكم بالمنصة</div></div>
+      <span class="pill">وضع المعاينة</span>
+    </header>
+    <section id="overview">
+      <div class="grid">
+        <div class="card"><div class="metric-label">إجمالي التجار</div><div class="metric">—</div><div class="metric-foot">سيظهر بعد ربط قاعدة البيانات</div></div>
+        <div class="card"><div class="metric-label">الطلبات</div><div class="metric">—</div><div class="metric-foot">بيانات حقيقية غير متصلة بعد</div></div>
+        <div class="card"><div class="metric-label">عمولات المنصة</div><div class="metric">—</div><div class="metric-foot">تُحسب بعد إعداد الدفع</div></div>
+        <div class="card"><div class="metric-label">الاشتراكات النشطة</div><div class="metric">—</div><div class="metric-foot">تُفعّل عند ربط نظام الاشتراكات</div></div>
+      </div>
+      <div class="section">
+        <div class="card"><h2>آخر النشاطات</h2><div class="rowline"><span>سيظهر تسجيل التجار والطلبات هنا</span><span class="status">بانتظار الربط</span></div><div class="rowline"><span>مراجعة المنتجات والإعلانات</span><span>—</span></div><div class="rowline"><span>تقارير العمولات</span><span>—</span></div></div>
+        <div class="card"><h2>مهام إعداد المنصة</h2><div class="rowline"><span>تصميم واجهة الإدارة</span><span class="status">معاينة أولية</span></div><div class="rowline"><span>تسجيل دخول آمن للمالك</span><span>قيد الإعداد</span></div><div class="rowline"><span>ربط قاعدة البيانات</span><span>لم يبدأ</span></div><div class="rowline"><span>اختبار الأجهزة والنشر</span><span>لاحقاً</span></div></div>
+      </div>
+      <div class="notice"><b>تنبيه مهم:</b> هذه نسخة واجهة تجريبية للتصميم فقط. لا تحتوي حالياً على تسجيل دخول حقيقي أو قاعدة بيانات أو معلومات تجار وطلبات أو تحكم فعلي. لا تستخدمها لإدارة أموال أو بيانات حقيقية قبل إكمال الحماية والربط والاختبار.</div>
+    </section>
+    <section id="other" hidden class="card"><h2 id="otherTitle"></h2><p style="color:#667085;line-height:1.9;font-size:14px">هذا القسم محضّر ضمن هيكل لوحة التحكم. سيتم تفعيله وربطه بالبيانات والصلاحيات عند بناء النظام الخلفي.</p><button class="outline" onclick="showOverview()">العودة إلى النظرة العامة</button></section>
+  </main>
+</div>
+<script>
+  const titles={overview:"نظرة عامة",merchants:"إدارة التجار",orders:"إدارة الطلبات",listings:"الإعلانات والعقارات",commissions:"العمولات والاشتراكات",settings:"إعدادات المنصة"};
+  const overview=document.getElementById('overview'),other=document.getElementById('other');
+  function showOverview(){overview.hidden=false;other.hidden=true;document.getElementById('pageTitle').textContent=titles.overview;document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page==='overview'))}
+  document.querySelectorAll('.nav button').forEach(btn=>btn.addEventListener('click',()=>{const p=btn.dataset.page;document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b===btn));if(p==='overview'){showOverview();return;}overview.hidden=true;other.hidden=false;document.getElementById('pageTitle').textContent=titles[p];document.getElementById('otherTitle').textContent=titles[p];}));
+  if('serviceWorker' in navigator && location.protocol.startsWith('http')) window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+</script>
+</body>
+</html>
